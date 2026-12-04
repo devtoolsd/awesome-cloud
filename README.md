@@ -36,6 +36,7 @@
 * [Vultr](https://www.vultr.com/) - Global cloud hosting.
 * [Hetzner Cloud](https://www.hetzner.com/cloud) - Cost-effective cloud in Europe.
 * [Flying Circus](https://flyingcircus.io/) - NixOS-powered cloud for IaC and managed application operations.
+* [Apidly](https://apidly.com/) - AI developer platform to build, deploy and serve AI: GPU servers billed per second, REST API and CLI.
 
 ---
 
