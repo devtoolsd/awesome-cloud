@@ -152,6 +152,7 @@
 * [VMware Tanzu](https://tanzu.vmware.com/) - Build, run, manage across clouds.
 * [HashiCorp Consul](https://www.consul.io/) - Multi-cloud service discovery & networking.
 * [DataRaven](https://dataraven.io/) - Managed cloud object storage transfers for multi-cloud workflows.
+* [s3-orchestrator](https://github.com/afreidah/s3-orchestrator) - Self-hosted storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
 
 ---
 
