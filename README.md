@@ -141,6 +141,7 @@
 * [AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/) - Analyze AWS costs.
 * [Azure Cost Management](https://azure.microsoft.com/en-us/services/cost-management/) - Track and control Azure spending.
 * [GCP Cost Tools](https://cloud.google.com/products/calculator) - GCP pricing calculator.
+* [QuorumProof AWS RDS Extended Support Calculator](https://quorumproof.com/tools/rds-sql-extended-support-calculator/) - Free browser calculator estimating annual AWS RDS Extended Support costs by region, vCPU-hours, standbys, and read replicas.
 
 ---
 
