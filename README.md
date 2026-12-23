@@ -96,6 +96,7 @@
 * [OpenTelemetry](https://opentelemetry.io/) - Observability framework for cloud-native software.
 * [ELK Stack](https://www.elastic.co/what-is/elk-stack) - Elasticsearch, Logstash, and Kibana.
 * [Loki](https://grafana.com/oss/loki/) - Prometheus-style log aggregation.
+* [probectl](https://github.com/ctlplne/probectl) - Network monitoring for cloud flow logs, NetFlow, IPFIX and sFlow.
 
 ---
 
@@ -131,6 +132,7 @@
 * [Azure Security Center](https://azure.microsoft.com/en-us/services/defender-for-cloud/) - Unified security management.
 * [Snyk](https://snyk.io/) - Find and fix vulnerabilities in dependencies.
 * [Clair](https://github.com/quay/clair) - Static analysis of vulnerabilities in containers.
+* [trstctl](https://github.com/ctlplne/trstctl) - Certificate issuance and workload identity for Kubernetes.
 
 ---
 
